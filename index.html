@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Navbar -->
+    <div class="navbar">
+                <h2 id="navbar_heading">Check Wheather</h2>
+              
+            </div>
+
+    <!-- Search -->
+    <div class="search-bar">
+      <input type="search" placeholder="Enter city..." id="search_city">
+        <select id="unit_selector">
+        <option value="metric">°C</option>
+        <option value="imperial">°F</option>
+      </select>
+
+      <img src="https://img.icons8.com/ios-filled/50/search--v1.png" alt="search" id="search_img">
+       
+    </div>
+
+    <!-- Weather Card -->
+    <div class="weather-card">
+      <div class="weather-left">
+        <p class="city"></p>
+        <img src="" alt="" id="icon">
+        <p class="temp"></p>
+        <p class="climate"></p>
+       
+      </div>
+
+      <div class="weather-right">
+        <div class="details" id="feels_like">
+          <p>FEELS LIKE<span class="highlight" id="feels_like"></span></p>
+          <!-- <p>Feels like <span class="highlight">24°</span></p> -->
+          
+        </div>
+        <div class="details" id="humidity">
+          <p>HUMIDITY<span class="highlight"></span></p>
+           <!-- <p>💧 Humidity: <span class="highlight">73%</span></p> -->
+        </div>
+        <div class="details" id="wind">
+          <p>WIND<span class="highlight"></span></p>
+           <!-- <p>🌬 Wind: <span class="highlight">18kph</span></p> -->
+        </div>
+        <div class="details" id="pressure">
+          <p>PRESSURE<span class="highlight"></span></p>
+           <!-- <p>⚡ Pressure: <span class="highlight">1014hPa</span></p> -->
+        </div>
+      </div>
+
+      
+    </div>
+
+    
+
+    <!-- Forecast -->
+     <div class="forecast">
+      <h3>Extended Forecast</h3>
+      <div class="forecast-cards">
+        <div class="forecast-card">
+          <p class="forecast-day"></p>
+          <img src="" alt="">
+          <p></p>
+        </div>
+        <div class="forecast-card">
+          <p class="forecast-day"></p>
+          <img src="" alt="">
+          <p></p>
+        </div>
+        <div class="forecast-card">
+          <p class="forecast-day"></p>
+          <img src="" alt="">
+          <p></p>
+        </div>
+         <div class="forecast-card">
+          <p class="forecast-day"></p>
+          <img src="" alt="">
+          <p></p>
+        </div>
+         <div class="forecast-card">
+          <p class="forecast-day"></p>
+          <img src="" alt="">
+          <p></p>
+        </div>
+       
+      
+      </div>
+    </div> 
+
+   
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
